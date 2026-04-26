@@ -1,0 +1,11 @@
+{
+  "name": "mc-bot",
+  "version": "1.0.0",
+  "main": "minecraft-afk-bot.js",
+  "scripts": {
+    "start": "node minecraft-afk-bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0"
+  }
+}
